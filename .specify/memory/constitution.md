@@ -1,50 +1,59 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Animal, Vegetable, Mineral Constitution
+
+> Guiding principles for recreating the classic Amstrad CPC 464 game using the AURORA-IA methodology
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicity First
+Code must be clean, simple, and easy to understand. We prioritize straightforward solutions over complex architectures. YAGNI (You Aren't Gonna Need It) is our guide: we do not implement features until they are needed.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Nostalgic Experience
+The interface must evoke the Amstrad CPC 464 experience from the 1980s. Uppercase text, Y/N responses, and characteristic messages from that era. Nostalgia is a fundamental part of the user experience.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Test-First (NON-NEGOTIABLE)
+TDD is mandatory following the Red-Green-Refactor cycle:
+1. Write failing tests
+2. Implement minimal code to pass
+3. Refactor while keeping tests green
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+Gherkin contracts define expected behavior before writing code.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### IV. Clear Documentation
+All code must be well documented. Comments explain the "why", not the "what". The README and specifications are sources of truth.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### V. Knowledge Persistence
+The knowledge tree must be persistent across sessions. The game learns and remembers. Data is stored in local JSON format, simple and readable.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+## Technical Constraints
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### Technology Stack
+- **Language**: Python 3.11+
+- **Dependencies**: Minimal (only `rich` for retro UI)
+- **Storage**: Local JSON (`data/knowledge.json`)
+- **Interface**: Terminal/Console only
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### Architecture
+- Clear separation: game logic, knowledge tree, UI
+- No heavy external dependencies
+- Compatible with Linux, macOS, and Windows
+
+## Quality Gates
+
+### Test Coverage
+- Unit tests: > 80% coverage
+- Contract tests (Gherkin): > 95% scenarios passing
+- Spec-to-Code drift: < 2%
+
+### Review Process
+1. All PRs must pass contract tests
+2. Verify compliance with this constitution
+3. The CI/CD pipeline is the final guardian
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution takes precedence over all other project practices. Any modification requires:
+1. Documentation of the proposed change
+2. Justification aligned with AURORA-IA principles
+3. Version and date update
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-11-28 | **Last Amended**: 2025-11-28
