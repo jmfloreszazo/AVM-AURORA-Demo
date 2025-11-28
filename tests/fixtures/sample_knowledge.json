@@ -1,0 +1,33 @@
+{
+  "question": "IS IT AN ANIMAL?",
+  "yes": {
+    "question": "DOES IT LIVE IN WATER?",
+    "yes": {
+      "question": "IS IT A MAMMAL?",
+      "yes": {
+        "object": "DOLPHIN"
+      },
+      "no": {
+        "object": "FISH"
+      }
+    },
+    "no": {
+      "question": "CAN IT FLY?",
+      "yes": {
+        "object": "BIRD"
+      },
+      "no": {
+        "object": "DOG"
+      }
+    }
+  },
+  "no": {
+    "question": "IS IT A PLANT?",
+    "yes": {
+      "object": "TREE"
+    },
+    "no": {
+      "object": "ROCK"
+    }
+  }
+}

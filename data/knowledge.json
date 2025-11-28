@@ -1,0 +1,15 @@
+{
+  "question": "IS IT AN ANIMAL?",
+  "yes": {
+    "question": "IS IT A SMALL RODENT?",
+    "yes": {
+      "object": "RAT"
+    },
+    "no": {
+      "object": "DOG"
+    }
+  },
+  "no": {
+    "object": "ROCK"
+  }
+}
